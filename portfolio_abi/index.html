@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abigail Gyau | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+
+<nav>
+    <div class="nav-logo">
+        <h2>AG</h2>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gathair.html">GatHair</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="contact.html" class="nav-cta">Let's Talk</a>
+</nav>
+
+<section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+
+    <div class="hero-content">
+        <p class="hero-eyebrow">Marketing & Communication Support Student</p>
+
+        <h1 class="hero-title">
+            Abigail <br><em>Gyau</em>
+        </h1>
+
+        <p class="hero-subtitle">
+            Founder & CEO @ GatHair
+        </p>
+
+        <div class="hero-buttons">
+            <a href="about.html" class="btn-primary">
+                Discover My Story
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Abigail Gyau — All rights reserved</p>
+</footer>
+
+<script>
+const cursor = document.getElementById('cursor');
+
+document.addEventListener('mousemove', (e) => {
+    cursor.style.left = e.clientX + 'px';
+    cursor.style.top = e.clientY + 'px';
+});
+
+const links = document.querySelectorAll('a');
+
+links.forEach(link => {
+    link.addEventListener('mouseenter', () => {
+        cursor.classList.add('big');
+    });
+
+    link.addEventListener('mouseleave', () => {
+        cursor.classList.remove('big');
+    });
+});
+</script>
+
+</body>
+</html>

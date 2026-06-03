@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Abigail Gyau</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="cursor"></div>
+
+<nav>
+<div class="nav-logo">
+<h2>AG</h2>
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="gathair.html">GatHair</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+<a href="contact.html" class="nav-cta">Let's Talk</a>
+</nav>
+
+<section id="blog" class="section">
+
+<p class="section-label">Blog</p>
+
+<h2 class="section-title">
+My <em>Journey</em>
+</h2>
+
+<div class="blog-coming-soon">
+
+<div class="blog-icon">✦</div>
+
+<p class="blog-main">
+Welcome to my blog!
+</p>
+
+<p class="blog-sub">
+This section is currently getting ready for the next exciting chapter of my studies.
+</p>
+
+<p class="blog-body">
+Soon, I will be sharing my personal experiences, insights, and professional growth during my Werkplekleren (WPL) and my upcoming internship. Here, you will be able to follow my daily journey as a Marketing & Communication Support student and see how I apply my passion for languages and customer experience in the corporate world.
+</p>
+
+<p class="blog-teaser">
+Stay tuned — the first updates will be posted here soon!
+</p>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Abigail Gyau — All rights reserved</p>
+</footer>
+
+<script>
+const cursor = document.getElementById('cursor');
+
+document.addEventListener('mousemove', (e) => {
+cursor.style.left = e.clientX + 'px';
+cursor.style.top = e.clientY + 'px';
+});
+
+const links = document.querySelectorAll('a');
+
+links.forEach(link => {
+link.addEventListener('mouseenter', () => {
+cursor.classList.add('big');
+});
+
+link.addEventListener('mouseleave', () => {
+cursor.classList.remove('big');
+});
+});
+</script>
+
+</body>
+</html>

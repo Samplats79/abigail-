@@ -17,15 +17,20 @@
         <h2>AG</h2>
     </div>
 
+    <div class="language-switch">
+        <button id="nl-btn">NL</button>
+        <button id="en-btn">EN</button>
+    </div>
+
     <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="gathair.html">GatHair</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a id="nav-home" href="index.html">Home</a></li>
+        <li><a id="nav-about" href="about.html">About</a></li>
+        <li><a id="nav-gathair" href="gathair.html">GatHair</a></li>
+        <li><a id="nav-blog" href="blog.html">Blog</a></li>
+        <li><a id="nav-contact" href="contact.html">Contact</a></li>
     </ul>
 
-    <a href="contact.html" class="nav-cta">Let's Talk</a>
+    <a href="contact.html" class="nav-cta" id="talk-btn">Let's Talk</a>
 </nav>
 
 <section id="hero">
@@ -33,29 +38,34 @@
     <div class="hero-pattern"></div>
 
     <div class="hero-content">
-        <p class="hero-eyebrow">Marketing & Communication Support Student</p>
+
+        <p class="hero-eyebrow" id="hero-eyebrow">
+            Marketing & Communication Support Student
+        </p>
 
         <h1 class="hero-title">
             Abigail <br><em>Gyau</em>
         </h1>
 
-        <p class="hero-subtitle">
+        <p class="hero-subtitle" id="hero-subtitle">
             Founder & CEO @ GatHair
         </p>
 
         <div class="hero-buttons">
-            <a href="about.html" class="btn-primary">
+            <a href="about.html" class="btn-primary" id="discover-btn">
                 Discover My Story
             </a>
         </div>
+
     </div>
 </section>
 
 <footer>
-    <p>© 2026 Abigail Gyau — All rights reserved</p>
+    <p id="footer-text">© 2026 Abigail Gyau — All rights reserved</p>
 </footer>
 
 <script>
+
 const cursor = document.getElementById('cursor');
 
 document.addEventListener('mousemove', (e) => {
@@ -74,6 +84,55 @@ links.forEach(link => {
         cursor.classList.remove('big');
     });
 });
+
+document.getElementById('nl-btn').addEventListener('click', () => {
+
+    document.documentElement.lang = "nl";
+
+    document.getElementById('nav-home').innerHTML = "Home";
+    document.getElementById('nav-about').innerHTML = "Over Mij";
+    document.getElementById('nav-blog').innerHTML = "Blog";
+    document.getElementById('nav-contact').innerHTML = "Contact";
+
+    document.getElementById('talk-btn').innerHTML = "Contacteer Mij";
+
+    document.getElementById('hero-eyebrow').innerHTML =
+    "Student Marketing & Communicatie Support";
+
+    document.getElementById('hero-subtitle').innerHTML =
+    "Oprichter & CEO van GatHair";
+
+    document.getElementById('discover-btn').innerHTML =
+    "Ontdek Mijn Verhaal";
+
+    document.getElementById('footer-text').innerHTML =
+    "© 2026 Abigail Gyau — Alle rechten voorbehouden";
+});
+
+document.getElementById('en-btn').addEventListener('click', () => {
+
+    document.documentElement.lang = "en";
+
+    document.getElementById('nav-home').innerHTML = "Home";
+    document.getElementById('nav-about').innerHTML = "About";
+    document.getElementById('nav-blog').innerHTML = "Blog";
+    document.getElementById('nav-contact').innerHTML = "Contact";
+
+    document.getElementById('talk-btn').innerHTML = "Let's Talk";
+
+    document.getElementById('hero-eyebrow').innerHTML =
+    "Marketing & Communication Support Student";
+
+    document.getElementById('hero-subtitle').innerHTML =
+    "Founder & CEO @ GatHair";
+
+    document.getElementById('discover-btn').innerHTML =
+    "Discover My Story";
+
+    document.getElementById('footer-text').innerHTML =
+    "© 2026 Abigail Gyau — All rights reserved";
+});
+
 </script>
 
 </body>

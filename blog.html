@@ -14,26 +14,35 @@
 <div id="cursor"></div>
 
 <nav>
+
 <div class="nav-logo">
 <h2>AG</h2>
 </div>
 
+<div class="language-switch">
+<button id="nl-btn">NL</button>
+<button id="en-btn">EN</button>
+</div>
+
 <ul class="nav-links">
-<li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
+<li><a id="nav-home" href="index.html">Home</a></li>
+<li><a id="nav-about" href="about.html">About</a></li>
 <li><a href="gathair.html">GatHair</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="contact.html">Contact</a></li>
+<li><a id="nav-blog" href="blog.html">Blog</a></li>
+<li><a id="nav-contact" href="contact.html">Contact</a></li>
 </ul>
 
-<a href="contact.html" class="nav-cta">Let's Talk</a>
+<a href="contact.html" class="nav-cta" id="talk-btn">Let's Talk</a>
+
 </nav>
 
 <section id="blog" class="section">
 
-<p class="section-label">Blog</p>
+<p class="section-label" id="blog-label">
+Blog
+</p>
 
-<h2 class="section-title">
+<h2 class="section-title" id="blog-title">
 My <em>Journey</em>
 </h2>
 
@@ -41,19 +50,19 @@ My <em>Journey</em>
 
 <div class="blog-icon">✦</div>
 
-<p class="blog-main">
+<p class="blog-main" id="blog-main">
 Welcome to my blog!
 </p>
 
-<p class="blog-sub">
+<p class="blog-sub" id="blog-sub">
 This section is currently getting ready for the next exciting chapter of my studies.
 </p>
 
-<p class="blog-body">
+<p class="blog-body" id="blog-body">
 Soon, I will be sharing my personal experiences, insights, and professional growth during my Werkplekleren (WPL) and my upcoming internship. Here, you will be able to follow my daily journey as a Marketing & Communication Support student and see how I apply my passion for languages and customer experience in the corporate world.
 </p>
 
-<p class="blog-teaser">
+<p class="blog-teaser" id="blog-teaser">
 Stay tuned — the first updates will be posted here soon!
 </p>
 
@@ -62,10 +71,11 @@ Stay tuned — the first updates will be posted here soon!
 </section>
 
 <footer>
-<p>© 2026 Abigail Gyau — All rights reserved</p>
+<p id="footer-text">© 2026 Abigail Gyau — All rights reserved</p>
 </footer>
 
 <script>
+
 const cursor = document.getElementById('cursor');
 
 document.addEventListener('mousemove', (e) => {
@@ -84,6 +94,71 @@ link.addEventListener('mouseleave', () => {
 cursor.classList.remove('big');
 });
 });
+
+document.getElementById("nl-btn").addEventListener("click", () => {
+
+document.documentElement.lang = "nl";
+
+document.getElementById("nav-home").innerHTML = "Home";
+document.getElementById("nav-about").innerHTML = "Over Mij";
+document.getElementById("nav-blog").innerHTML = "Blog";
+document.getElementById("nav-contact").innerHTML = "Contact";
+
+document.getElementById("talk-btn").innerHTML = "Contacteer Mij";
+
+document.getElementById("blog-label").innerHTML = "Blog";
+
+document.getElementById("blog-title").innerHTML =
+"Mijn <em>Reis</em>";
+
+document.getElementById("blog-main").innerHTML =
+"Welkom op mijn blog!";
+
+document.getElementById("blog-sub").innerHTML =
+"Deze sectie maakt zich momenteel klaar voor het volgende spannende hoofdstuk van mijn studies.";
+
+document.getElementById("blog-body").innerHTML =
+"Binnenkort deel ik hier mijn persoonlijke ervaringen, inzichten en professionele groei tijdens mijn Werkplekleren (WPL) en mijn toekomstige stage. Hier kan je mijn dagelijkse traject volgen als student Marketing & Communicatie Support en ontdekken hoe ik mijn passie voor talen en klantgerichtheid toepas in de bedrijfswereld.";
+
+document.getElementById("blog-teaser").innerHTML =
+"Blijf zeker terugkomen — de eerste updates verschijnen hier binnenkort!";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 Abigail Gyau — Alle rechten voorbehouden";
+});
+
+document.getElementById("en-btn").addEventListener("click", () => {
+
+document.documentElement.lang = "en";
+
+document.getElementById("nav-home").innerHTML = "Home";
+document.getElementById("nav-about").innerHTML = "About";
+document.getElementById("nav-blog").innerHTML = "Blog";
+document.getElementById("nav-contact").innerHTML = "Contact";
+
+document.getElementById("talk-btn").innerHTML = "Let's Talk";
+
+document.getElementById("blog-label").innerHTML = "Blog";
+
+document.getElementById("blog-title").innerHTML =
+"My <em>Journey</em>";
+
+document.getElementById("blog-main").innerHTML =
+"Welcome to my blog!";
+
+document.getElementById("blog-sub").innerHTML =
+"This section is currently getting ready for the next exciting chapter of my studies.";
+
+document.getElementById("blog-body").innerHTML =
+"Soon, I will be sharing my personal experiences, insights, and professional growth during my Werkplekleren (WPL) and my upcoming internship. Here, you will be able to follow my daily journey as a Marketing & Communication Support student and see how I apply my passion for languages and customer experience in the corporate world.";
+
+document.getElementById("blog-teaser").innerHTML =
+"Stay tuned — the first updates will be posted here soon!";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 Abigail Gyau — All rights reserved";
+});
+
 </script>
 
 </body>

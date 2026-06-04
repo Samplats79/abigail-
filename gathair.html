@@ -14,30 +14,39 @@
 <div id="cursor"></div>
 
 <nav>
+
 <div class="nav-logo">
 <h2>AG</h2>
 </div>
 
+<div class="language-switch">
+<button id="nl-btn">NL</button>
+<button id="en-btn">EN</button>
+</div>
+
 <ul class="nav-links">
-<li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
+<li><a id="nav-home" href="index.html">Home</a></li>
+<li><a id="nav-about" href="about.html">About</a></li>
 <li><a href="gathair.html">GatHair</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="contact.html">Contact</a></li>
+<li><a id="nav-blog" href="blog.html">Blog</a></li>
+<li><a id="nav-contact" href="contact.html">Contact</a></li>
 </ul>
 
-<a href="contact.html" class="nav-cta">Let's Talk</a>
+<a href="contact.html" class="nav-cta" id="talk-btn">Let's Talk</a>
+
 </nav>
 
 <section id="gathair" class="section section-dark">
 
-<p class="section-label">GatHair</p>
+<p class="section-label" id="gathair-label">
+GatHair
+</p>
 
-<h2 class="section-title">
+<h2 class="section-title" id="gathair-title">
 My <em>Work</em>
 </h2>
 
-<p class="section-text" style="margin-bottom:60px;">
+<p class="section-text" id="gathair-text" style="margin-bottom:60px;">
 As the Founder & CEO of GatHair, I manage all social media marketing,
 brand identity, and content creation. Here is a glimpse of the visual
 assets and campaigns I designed to engage our community and build brand loyalty.
@@ -70,10 +79,11 @@ assets and campaigns I designed to engage our community and build brand loyalty.
 </section>
 
 <footer>
-<p>© 2026 Abigail Gyau — All rights reserved</p>
+<p id="footer-text">© 2026 Abigail Gyau — All rights reserved</p>
 </footer>
 
 <script>
+
 const cursor = document.getElementById('cursor');
 
 document.addEventListener('mousemove', (e) => {
@@ -92,6 +102,49 @@ link.addEventListener('mouseleave', () => {
 cursor.classList.remove('big');
 });
 });
+
+document.getElementById("nl-btn").addEventListener("click", () => {
+
+document.documentElement.lang = "nl";
+
+document.getElementById("nav-home").innerHTML = "Home";
+document.getElementById("nav-about").innerHTML = "Over Mij";
+document.getElementById("nav-blog").innerHTML = "Blog";
+document.getElementById("nav-contact").innerHTML = "Contact";
+
+document.getElementById("talk-btn").innerHTML = "Contacteer Mij";
+
+document.getElementById("gathair-title").innerHTML =
+"Mijn <em>Werk</em>";
+
+document.getElementById("gathair-text").innerHTML =
+"Als oprichter en CEO van GatHair beheer ik alle social media marketing, merkidentiteit en contentcreatie. Hieronder krijg je een indruk van de visuele ontwerpen en campagnes die ik heb ontwikkeld om onze community te betrekken en merkloyaliteit op te bouwen.";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 Abigail Gyau — Alle rechten voorbehouden";
+});
+
+document.getElementById("en-btn").addEventListener("click", () => {
+
+document.documentElement.lang = "en";
+
+document.getElementById("nav-home").innerHTML = "Home";
+document.getElementById("nav-about").innerHTML = "About";
+document.getElementById("nav-blog").innerHTML = "Blog";
+document.getElementById("nav-contact").innerHTML = "Contact";
+
+document.getElementById("talk-btn").innerHTML = "Let's Talk";
+
+document.getElementById("gathair-title").innerHTML =
+"My <em>Work</em>";
+
+document.getElementById("gathair-text").innerHTML =
+"As the Founder & CEO of GatHair, I manage all social media marketing, brand identity, and content creation. Here is a glimpse of the visual assets and campaigns I designed to engage our community and build brand loyalty.";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 Abigail Gyau — All rights reserved";
+});
+
 </script>
 
 </body>

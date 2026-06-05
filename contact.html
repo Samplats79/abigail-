@@ -14,39 +14,48 @@
 <div id="cursor"></div>
 
 <nav>
+
 <div class="nav-logo">
 <h2>AG</h2>
 </div>
 
+<div class="language-switch">
+<button id="nl-btn">NL</button>
+<button id="en-btn">EN</button>
+</div>
+
 <ul class="nav-links">
-<li><a href="index.html">Home</a></li>
-<li><a href="about.html">About</a></li>
-<li><a href="gathair.html">Portofolio</a></li>
-<li><a href="blog.html">Blog</a></li>
-<li><a href="contact.html">Contact</a></li>
+<li><a id="nav-home" href="index.html">Home</a></li>
+<li><a id="nav-about" href="about.html">About</a></li>
+<li><a id="nav-gathair" href="gathair.html">Portfolio</a></li>
+<li><a id="nav-blog" href="blog.html">Blog</a></li>
+<li><a id="nav-contact" href="contact.html">Contact</a></li>
 </ul>
 
-<a href="contact.html" class="nav-cta">Let's Talk</a>
+<a href="contact.html" class="nav-cta" id="talk-btn">Let's Talk</a>
+
 </nav>
 
 <section id="contact" class="section section-dark">
 
-<p class="section-label">Contact</p>
+<p class="section-label" id="contact-label">
+Contact
+</p>
 
-<h2 class="section-title">
+<h2 class="section-title" id="contact-title">
 Let's <em>Connect</em>
 </h2>
 
-<p class="section-text" style="margin-bottom:50px;">
+<p class="section-text" id="contact-text" style="margin-bottom:50px;">
 Feel free to reach out — whether for collaborations, questions, or just to say hi.
 </p>
 
 <div class="contact-cards">
 
-<a href=" abigailgyau94@gmail.com" class="contact-card">
+<a href="mailto:abigailgyau94@gmail.com" class="contact-card">
 <span class="contact-icon">✉</span>
-<span class="contact-label">Email</span>
-<span class="contact-value"> abigailgyau94@gmail.com</span>
+<span class="contact-label" id="email-label">Email</span>
+<span class="contact-value">abigailgyau94@gmail.com</span>
 </a>
 
 <a href="https://www.linkedin.com/in/abigail-gyau-gh?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" class="contact-card">
@@ -60,10 +69,11 @@ Feel free to reach out — whether for collaborations, questions, or just to say
 </section>
 
 <footer>
-<p>© 2026 Abigail Gyau — All rights reserved</p>
+<p id="footer-text">© 2026 Abigail Gyau — All rights reserved</p>
 </footer>
 
 <script>
+
 const cursor = document.getElementById('cursor');
 
 document.addEventListener('mousemove', (e) => {
@@ -82,6 +92,49 @@ link.addEventListener('mouseleave', () => {
 cursor.classList.remove('big');
 });
 });
+
+document.getElementById("nl-btn").addEventListener("click", () => {
+
+document.documentElement.lang = "nl";
+
+document.getElementById("nav-home").innerHTML = "Home";
+document.getElementById("nav-about").innerHTML = "Over Mij";
+document.getElementById("nav-blog").innerHTML = "Blog";
+document.getElementById("nav-contact").innerHTML = "Contact";
+
+document.getElementById("talk-btn").innerHTML = "Contacteer Mij";
+
+document.getElementById("contact-title").innerHTML =
+"Laten We <em>Verbinden</em>";
+
+document.getElementById("contact-text").innerHTML =
+"Neem gerust contact op voor samenwerkingen, vragen of gewoon om hallo te zeggen.";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 Abigail Gyau — Alle rechten voorbehouden";
+});
+
+document.getElementById("en-btn").addEventListener("click", () => {
+
+document.documentElement.lang = "en";
+
+document.getElementById("nav-home").innerHTML = "Home";
+document.getElementById("nav-about").innerHTML = "About";
+document.getElementById("nav-blog").innerHTML = "Blog";
+document.getElementById("nav-contact").innerHTML = "Contact";
+
+document.getElementById("talk-btn").innerHTML = "Let's Talk";
+
+document.getElementById("contact-title").innerHTML =
+"Let's <em>Connect</em>";
+
+document.getElementById("contact-text").innerHTML =
+"Feel free to reach out — whether for collaborations, questions, or just to say hi.";
+
+document.getElementById("footer-text").innerHTML =
+"© 2026 Abigail Gyau — All rights reserved";
+});
+
 </script>
 
 </body>

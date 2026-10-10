@@ -1,164 +1,246 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog | Abigail Gyau</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Abigail Gyau</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="blog-page">
 
-<div id="cursor"></div>
+<div id="cursor" aria-hidden="true"></div>
 
-<nav>
+<nav aria-label="Main navigation">
+  <div class="nav-logo">
+    <h2>
+      <a href="index.html" aria-label="Abigail Gyau — Home">AG</a>
+    </h2>
+  </div>
 
-<div class="nav-logo">
-<h2>AG</h2>
-</div>
+  <div class="language-switch">
+    <button id="nl-btn" type="button" aria-pressed="false">NL</button>
+    <button id="en-btn" type="button" aria-pressed="true">EN</button>
+  </div>
 
-<div class="language-switch">
-<button id="nl-btn">NL</button>
-<button id="en-btn">EN</button>
-</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a id="nav-about" href="about.html">About</a></li>
+    <li><a href="gathair.html">Portfolio</a></li>
+    <li><a href="blog.html" aria-current="page">Blog</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
 
-<ul class="nav-links">
-<li><a id="nav-home" href="index.html">Home</a></li>
-<li><a id="nav-about" href="about.html">About</a></li>
-<li><a href="gathair.html">Portofolio</a></li>
-<li><a id="nav-blog" href="blog.html">Blog</a></li>
-<li><a id="nav-contact" href="contact.html">Contact</a></li>
-</ul>
-
-<a href="contact.html" class="nav-cta" id="talk-btn">Let's Talk</a>
-
+  <a href="contact.html" class="nav-cta" id="talk-btn">Let's Talk</a>
 </nav>
 
-<section id="blog" class="section">
+<main id="blog" class="section">
+  <p class="section-label">Blog</p>
 
-<p class="section-label" id="blog-label">
-Blog
-</p>
+  <h1 class="section-title" id="blog-title">
+    My <em>Journey</em>
+  </h1>
 
-<h2 class="section-title" id="blog-title">
-My <em>Journey</em>
-</h2>
+  <p class="section-text blog-intro" id="blog-intro">
+    Weekly stories from my internship at NMBS.
+  </p>
 
-<div class="blog-coming-soon">
+  <!-- BLOGPOST WEEK 1 -->
+  <article class="blog-post" id="week-1">
 
-<div class="blog-icon">✦</div>
+    <!-- ENGLISH -->
+    <div lang="en" data-language="en">
+      <header class="blog-post-header">
+        <p class="blog-week">Week 1 · Internship at NMBS</p>
 
-<p class="blog-main" id="blog-main">
-Welcome to my blog!
-</p>
+        <h2 class="blog-post-title">My First Week at NMBS</h2>
 
-<p class="blog-sub" id="blog-sub">
-This section is currently getting ready for the next exciting chapter of my studies.
-</p>
+        <p>My first week at NMBS was mainly about getting familiar with the company, meeting new people and discovering what my internship would look like.</p>
+      </header>
 
-<p class="blog-body" id="blog-body">
-Soon, I will be sharing my personal experiences, insights, and professional growth during my Werkplekleren (WPL) and my upcoming internship. Here, you will be able to follow my daily journey as a Marketing & Communication Support student and see how I apply my passion for languages and customer experience in the corporate world.
-</p>
+      <section class="blog-day">
+        <h3>Day 1 – Getting Started</h3>
 
-<p class="blog-teaser" id="blog-teaser">
-Stay tuned — the first updates will be posted here soon!
-</p>
+        <p>On my first internship day, I honestly did not really know how to feel because I did not know what to expect. The day mainly consisted of a tour around the company and some practical information, which helped me get a better idea of where I would be working and what the internship would involve.</p>
 
-</div>
+        <p>The environment immediately felt positive. Everyone I met was friendly and welcoming, so I did not have anything to complain about. By the end of the day, I already felt more comfortable and was ready to come back the next day.</p>
 
-</section>
+        <p>I also had a short conversation with someone who works for another transportation company, specifically in the bus sector. We talked about my studies, my internship and what I would be doing at NMBS. It was nice to meet someone new and have a spontaneous conversation on my first day.</p>
+
+        <p>Overall, I would rate my first day 6/10, mainly because it was more of an introduction and orientation day.</p>
+
+        <p class="blog-mood">Mood: Excited</p>
+      </section>
+
+      <section class="blog-day">
+        <h3>Day 2 – Discovering Digital Customer Care</h3>
+
+        <p>My second day was more focused on learning. The training was quite intense and left me feeling a little drained, but it was also very informative.</p>
+
+        <p>I had the opportunity to sit with the Digital Customer Care (DCC) team. They communicate with customers and respond to their questions and concerns through social media platforms such as Instagram and Facebook.</p>
+
+        <p>It was interesting to see how customer communication works behind the scenes and how important it is to respond to customers in a clear and professional way. I would rate this day an 8/10, because I learned a lot. I would have liked to spend even more time with the team, as that would have given me the opportunity to gain even more insight into their work.</p>
+
+        <p class="blog-mood">Mood: Excited</p>
+      </section>
+
+      <section class="blog-day">
+        <h3>Day 3 – Learning From My Colleagues</h3>
+
+        <p>My third and final internship day of the week was a little different. Unfortunately, my laptop decided to stop working, so I was not able to do much of my planned work on it.</p>
+
+        <p>Instead, I used the opportunity to interview some of my colleagues. This actually turned out to be a useful experience because I was able to learn more about the company through their personal experiences and perspectives.</p>
+
+        <p>Everyone I spoke to was very nice and approachable, which made it easy to have conversations with them. Even though the day did not go exactly as planned, I still managed to learn more about NMBS and the people who work there.</p>
+
+        <p>I would rate this day a 6/10. So far, I have not really experienced any major difficulties, and I am still getting used to my new environment.</p>
+
+        <p class="blog-mood">Mood: Learning</p>
+      </section>
+
+      <section class="blog-day">
+        <h3>Looking Back on My First Week</h3>
+
+        <p>Looking back, my first week at NMBS was mainly about discovering, observing and learning. I got to know the company, met different colleagues and had the opportunity to see how different teams communicate with customers.</p>
+
+        <p>Although not every day went exactly as planned, each day taught me something new. I am looking forward to discovering more about the company, gaining more experience and seeing what the next weeks of my internship will bring.</p>
+      </section>
+    </div>
+
+    <!-- NEDERLANDS -->
+    <div lang="nl" data-language="nl" hidden>
+      <header class="blog-post-header">
+        <p class="blog-week">Week 1 · Stage bij NMBS</p>
+
+        <h2 class="blog-post-title">Mijn eerste week bij NMBS</h2>
+
+        <p>Mijn eerste week bij NMBS draaide vooral om kennismaken met het bedrijf, nieuwe mensen ontmoeten en ontdekken hoe mijn stage eruit zou zien.</p>
+      </header>
+
+      <section class="blog-day">
+        <h3>Dag 1 – Een eerste kennismaking</h3>
+
+        <p>Op mijn eerste stagedag wist ik eerlijk gezegd niet goed hoe ik me moest voelen, omdat ik niet wist wat ik kon verwachten. De dag bestond vooral uit een rondleiding door het bedrijf en praktische informatie. Dat hielp me om een beter beeld te krijgen van mijn werkplek en van wat de stage zou inhouden.</p>
+
+        <p>De sfeer voelde meteen positief aan. Iedereen die ik ontmoette was vriendelijk en gastvrij, dus ik had niets te klagen. Tegen het einde van de dag voelde ik me al meer op mijn gemak en was ik klaar om de volgende dag terug te komen.</p>
+
+        <p>Ik had ook een kort gesprek met iemand die voor een ander vervoersbedrijf werkt, meer bepaald in de bussector. We praatten over mijn studies, mijn stage en wat ik bij NMBS zou doen. Het was fijn om op mijn eerste dag iemand nieuw te ontmoeten en spontaan een gesprek te voeren.</p>
+
+        <p>In het algemeen zou ik mijn eerste dag een 6/10 geven, vooral omdat het een kennismakings- en oriëntatiedag was.</p>
+
+        <p class="blog-mood">Gevoel: Enthousiast</p>
+      </section>
+
+      <section class="blog-day">
+        <h3>Dag 2 – Digital Customer Care ontdekken</h3>
+
+        <p>Mijn tweede dag stond meer in het teken van leren. De opleiding was vrij intensief en maakte me wat moe, maar ze was ook heel leerrijk.</p>
+
+        <p>Ik kreeg de kans om mee te kijken met het Digital Customer Care-team (DCC). Zij communiceren met klanten en beantwoorden hun vragen en opmerkingen via sociale media zoals Instagram en Facebook.</p>
+
+        <p>Het was interessant om te zien hoe klantencommunicatie achter de schermen verloopt en hoe belangrijk het is om klanten duidelijk en professioneel te antwoorden. Ik zou deze dag een 8/10 geven, omdat ik veel heb geleerd. Ik had graag nog meer tijd met het team doorgebracht, want dan had ik nog meer inzicht in hun werk kunnen krijgen.</p>
+
+        <p class="blog-mood">Gevoel: Enthousiast</p>
+      </section>
+
+      <section class="blog-day">
+        <h3>Dag 3 – Leren van mijn collega's</h3>
+
+        <p>Mijn derde en laatste stagedag van de week verliep wat anders. Helaas besloot mijn laptop het niet meer te doen, waardoor ik weinig van mijn geplande werk erop kon uitvoeren.</p>
+
+        <p>In plaats daarvan gebruikte ik de gelegenheid om enkele collega's te interviewen. Dat bleek eigenlijk een nuttige ervaring, omdat ik via hun persoonlijke ervaringen en perspectieven meer over het bedrijf kon leren.</p>
+
+        <p>Iedereen met wie ik sprak was heel vriendelijk en toegankelijk, waardoor het gemakkelijk was om gesprekken te voeren. Hoewel de dag niet helemaal verliep zoals gepland, leerde ik toch meer over NMBS en de mensen die er werken.</p>
+
+        <p>Ik zou deze dag een 6/10 geven. Tot nu toe heb ik nog geen grote moeilijkheden ervaren en ben ik nog aan het wennen aan mijn nieuwe omgeving.</p>
+
+        <p class="blog-mood">Gevoel: Aan het leren</p>
+      </section>
+
+      <section class="blog-day">
+        <h3>Terugblik op mijn eerste week</h3>
+
+        <p>Als ik terugkijk, draaide mijn eerste week bij NMBS vooral om ontdekken, observeren en leren. Ik leerde het bedrijf kennen, ontmoette verschillende collega's en kreeg de kans om te zien hoe verschillende teams met klanten communiceren.</p>
+
+        <p>Hoewel niet elke dag precies verliep zoals gepland, leerde ik elke dag iets nieuws. Ik kijk ernaar uit om meer over het bedrijf te ontdekken, meer ervaring op te doen en te zien wat de volgende weken van mijn stage zullen brengen.</p>
+      </section>
+    </div>
+  </article>
+
+  <!-- Voeg hier later de volgende wekelijkse blogpost toe. -->
+
+</main>
 
 <footer>
-<p id="footer-text">© 2026 Abigail Gyau — All rights reserved</p>
+  <p id="footer-text">© 2026 Abigail Gyau — All rights reserved</p>
 </footer>
 
 <script>
-
 const cursor = document.getElementById('cursor');
 
-document.addEventListener('mousemove', (e) => {
-cursor.style.left = e.clientX + 'px';
-cursor.style.top = e.clientY + 'px';
+document.addEventListener('mousemove', (event) => {
+  cursor.style.left = event.clientX + 'px';
+  cursor.style.top = event.clientY + 'px';
 });
 
-const links = document.querySelectorAll('a');
+document.querySelectorAll('a, button').forEach((element) => {
+  element.addEventListener('mouseenter', () => {
+    cursor.classList.add('big');
+  });
 
-links.forEach(link => {
-link.addEventListener('mouseenter', () => {
-cursor.classList.add('big');
+  element.addEventListener('mouseleave', () => {
+    cursor.classList.remove('big');
+  });
 });
 
-link.addEventListener('mouseleave', () => {
-cursor.classList.remove('big');
-});
-});
+const translations = {
+  en: {
+    about: 'About',
+    talk: "Let's Talk",
+    title: 'My <em>Journey</em>',
+    intro: 'Weekly stories from my internship at NMBS.',
+    footer: '© 2026 Abigail Gyau — All rights reserved'
+  },
+  nl: {
+    about: 'Over Mij',
+    talk: 'Contacteer Mij',
+    title: 'Mijn <em>Reis</em>',
+    intro: 'Wekelijkse verhalen over mijn stage bij NMBS.',
+    footer: '© 2026 Abigail Gyau — Alle rechten voorbehouden'
+  }
+};
 
-document.getElementById("nl-btn").addEventListener("click", () => {
+function setLanguage(language) {
+  const copy = translations[language];
 
-document.documentElement.lang = "nl";
+  document.documentElement.lang = language;
+  document.getElementById('nav-about').textContent = copy.about;
+  document.getElementById('talk-btn').textContent = copy.talk;
+  document.getElementById('blog-title').innerHTML = copy.title;
+  document.getElementById('blog-intro').textContent = copy.intro;
+  document.getElementById('footer-text').textContent = copy.footer;
 
-document.getElementById("nav-home").innerHTML = "Home";
-document.getElementById("nav-about").innerHTML = "Over Mij";
-document.getElementById("nav-blog").innerHTML = "Blog";
-document.getElementById("nav-contact").innerHTML = "Contact";
+  document.querySelectorAll('[data-language]').forEach((block) => {
+    block.hidden = block.dataset.language !== language;
+  });
 
-document.getElementById("talk-btn").innerHTML = "Contacteer Mij";
+  ['nl', 'en'].forEach((value) => {
+    document.getElementById(value + '-btn').setAttribute(
+      'aria-pressed',
+      String(value === language)
+    );
+  });
+}
 
-document.getElementById("blog-label").innerHTML = "Blog";
-
-document.getElementById("blog-title").innerHTML =
-"Mijn <em>Reis</em>";
-
-document.getElementById("blog-main").innerHTML =
-"Welkom op mijn blog!";
-
-document.getElementById("blog-sub").innerHTML =
-"Deze sectie maakt zich momenteel klaar voor het volgende spannende hoofdstuk van mijn studies.";
-
-document.getElementById("blog-body").innerHTML =
-"Binnenkort deel ik hier mijn persoonlijke ervaringen, inzichten en professionele groei tijdens mijn Werkplekleren (WPL) en mijn toekomstige stage. Hier kan je mijn dagelijkse traject volgen als student Marketing & Communicatie Support en ontdekken hoe ik mijn passie voor talen en klantgerichtheid toepas in de bedrijfswereld.";
-
-document.getElementById("blog-teaser").innerHTML =
-"Blijf zeker terugkomen — de eerste updates verschijnen hier binnenkort!";
-
-document.getElementById("footer-text").innerHTML =
-"© 2026 Abigail Gyau — Alle rechten voorbehouden";
-});
-
-document.getElementById("en-btn").addEventListener("click", () => {
-
-document.documentElement.lang = "en";
-
-document.getElementById("nav-home").innerHTML = "Home";
-document.getElementById("nav-about").innerHTML = "About";
-document.getElementById("nav-blog").innerHTML = "Blog";
-document.getElementById("nav-contact").innerHTML = "Contact";
-
-document.getElementById("talk-btn").innerHTML = "Let's Talk";
-
-document.getElementById("blog-label").innerHTML = "Blog";
-
-document.getElementById("blog-title").innerHTML =
-"My <em>Journey</em>";
-
-document.getElementById("blog-main").innerHTML =
-"Welcome to my blog!";
-
-document.getElementById("blog-sub").innerHTML =
-"This section is currently getting ready for the next exciting chapter of my studies.";
-
-document.getElementById("blog-body").innerHTML =
-"Soon, I will be sharing my personal experiences, insights, and professional growth during my Werkplekleren (WPL) and my upcoming internship. Here, you will be able to follow my daily journey as a Marketing & Communication Support student and see how I apply my passion for languages and customer experience in the corporate world.";
-
-document.getElementById("blog-teaser").innerHTML =
-"Stay tuned — the first updates will be posted here soon!";
-
-document.getElementById("footer-text").innerHTML =
-"© 2026 Abigail Gyau — All rights reserved";
+document.getElementById('nl-btn').addEventListener('click', () => {
+  setLanguage('nl');
 });
 
+document.getElementById('en-btn').addEventListener('click', () => {
+  setLanguage('en');
+});
 </script>
 
 </body>

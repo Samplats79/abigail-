@@ -18,6 +18,128 @@
     .blog-post-header > p + p {
       margin-top: 18px;
     }
+
+    .blog-entry {
+      margin-top: 18px;
+    }
+
+    .blog-entry p {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: rgba(248, 245, 242, 0.88);
+    }
+
+    .blog-entry p + p {
+      margin-top: 18px;
+    }
+
+    .blog-post [hidden] {
+      display: none !important;
+    }
+
+    .blog-interactions {
+      margin-top: 36px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(196, 144, 154, 0.3);
+    }
+
+    .blog-interactions button {
+      padding: 10px 16px;
+      background: transparent;
+      border: 1px solid var(--rose);
+      color: var(--white);
+      font: inherit;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+
+    .blog-interactions button[aria-pressed="true"],
+    .blog-interactions button[type="submit"] {
+      background: var(--rose);
+      color: var(--black);
+    }
+
+    .blog-interactions button:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+
+    .blog-interactions h3 {
+      margin: 26px 0 16px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      font-weight: 400;
+    }
+
+    .blog-comment-list {
+      list-style: none;
+      margin-bottom: 22px;
+    }
+
+    .blog-comment-list li {
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(196, 144, 154, 0.15);
+    }
+
+    .blog-comment-list strong {
+      font-size: 0.95rem;
+      color: var(--rose-light);
+    }
+
+    .blog-comment-list time {
+      display: block;
+      margin: 4px 0 10px;
+      font-size: 0.8rem;
+      opacity: 0.7;
+    }
+
+    .blog-comment-list p {
+      line-height: 1.7;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .blog-comment-form {
+      display: grid;
+      gap: 10px;
+    }
+
+    .blog-comment-form label {
+      font-size: 0.9rem;
+    }
+
+    .blog-comment-form input,
+    .blog-comment-form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid rgba(196, 144, 154, 0.4);
+      background: var(--black);
+      color: var(--white);
+      font: inherit;
+      font-size: 1rem;
+      cursor: text;
+    }
+
+    .blog-comment-form textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .blog-comment-form button {
+      justify-self: start;
+    }
+
+    .blog-comment-note,
+    .blog-comment-status,
+    .blog-comment-empty {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin: 12px 0;
+    }
+
+    .blog-comment-note {
+      opacity: 0.75;
+    }
   </style>
 </head>
 
@@ -56,13 +178,83 @@
   </h1>
 
   <p class="section-text blog-intro" id="blog-intro">
-    Weekly stories from my internship at NMBS.
+    Stories from my internship at NMBS.
   </p>
+
+  <!-- NIEUWE BLOGPOST -->
+  <article class="blog-post" id="respect-starts-with-you">
+
+    <!-- ENGLISH -->
+    <div lang="en" data-language="en">
+      <header class="blog-post-header">
+        <p class="blog-week">
+          Internship update · NMBS ·
+          <time datetime="2026-10-22">22/10</time>
+        </p>
+
+        <h2 class="blog-post-title">
+          Respect Starts With You: A New Challenge at NMBS
+        </h2>
+
+        <img
+          src="images/one.jpeg"
+          alt="Workspace with a laptop, tablet and material for the respect campaign"
+          width="1200"
+          height="1600"
+          loading="lazy"
+          style="display: block; width: 100%; max-width: 420px; height: auto; margin: 24px auto;"
+        >
+
+        <p>This week, I returned to my internship at the NMBS Contact Centre. After being away for a while, it felt good to be back and continue working on my internship assignments.</p>
+      </header>
+
+      <div class="blog-entry">
+        <p>I started working on a new project: developing an internal communication campaign about respect in the workplace, called “Respect Starts With You.” For this assignment, I was given the freedom to decide how I wanted to develop the campaign and which elements I wanted to include. I find this particularly interesting because it allows me to express my creativity while putting the knowledge I have gained during my Marketing and Communication Support studies into practice.</p>
+
+        <p>Besides starting my new project, I also had the opportunity to meet some new interns who are studying the same course as me. It was nice to talk to them and exchange experiences. What I especially like is that they are bilingual. We agreed that they would occasionally speak French with me to help me improve my language skills. I see this as a great opportunity to develop not only professionally but also personally by strengthening my French.</p>
+
+        <p>Overall, this week was mainly about settling back into my internship, meeting new people and taking on a creative challenge. I am looking forward to developing my campaign further and discovering how I can turn my ideas into actual communication materials.</p>
+      </div>
+    </div>
+
+    <!-- NEDERLANDS -->
+    <div lang="nl" data-language="nl" hidden>
+      <header class="blog-post-header">
+        <p class="blog-week">
+          Stage-update · NMBS ·
+          <time datetime="2026-10-22">22/10</time>
+        </p>
+
+        <h2 class="blog-post-title">
+          Respect Starts With You: een nieuwe uitdaging bij NMBS
+        </h2>
+
+        <img
+          src="images/one.jpeg"
+          alt="Werkplek met een laptop, tablet en materiaal voor de respectcampagne"
+          width="1200"
+          height="1600"
+          loading="lazy"
+          style="display: block; width: 100%; max-width: 420px; height: auto; margin: 24px auto;"
+        >
+
+        <p>Deze week keerde ik terug naar mijn stage bij het NMBS Contact Centre. Nadat ik een tijdje afwezig was geweest, voelde het goed om terug te zijn en verder te werken aan mijn stageopdrachten.</p>
+      </header>
+
+      <div class="blog-entry">
+        <p>Ik begon aan een nieuw project: het ontwikkelen van een interne communicatiecampagne over respect op de werkvloer, met de naam “Respect Starts With You.” Voor deze opdracht kreeg ik de vrijheid om zelf te bepalen hoe ik de campagne wilde uitwerken en welke elementen ik erin wilde opnemen. Dat vind ik bijzonder interessant, omdat ik zo mijn creativiteit kan uiten en tegelijk de kennis uit mijn opleiding Marketing &amp; Communicatie Support in de praktijk kan toepassen.</p>
+
+        <p>Naast de start van mijn nieuwe project kreeg ik ook de kans om enkele nieuwe stagiairs te ontmoeten die dezelfde opleiding volgen als ik. Het was fijn om met hen te praten en ervaringen uit te wisselen. Wat ik vooral leuk vind, is dat ze tweetalig zijn. We spraken af dat ze af en toe Frans met mij zouden spreken om me te helpen mijn taalvaardigheid te verbeteren. Ik zie dit als een mooie kans om me zowel professioneel als persoonlijk te ontwikkelen door mijn Frans te versterken.</p>
+
+        <p>Deze week draaide vooral om opnieuw mijn draai te vinden op mijn stage, nieuwe mensen te ontmoeten en een creatieve uitdaging aan te gaan. Ik kijk ernaar uit om mijn campagne verder uit te werken en te ontdekken hoe ik mijn ideeën kan omzetten in concreet communicatiemateriaal.</p>
+      </div>
+    </div>
+
+  </article>
 
   <!-- BLOGPOST WEEK 1 -->
   <article class="blog-post" id="week-1">
 
-    <!-- ENGLISH -->
     <div lang="en" data-language="en">
       <header class="blog-post-header">
         <p class="blog-week">Week 1 · Internship at NMBS</p>
@@ -105,7 +297,6 @@
       </section>
     </div>
 
-    <!-- NEDERLANDS -->
     <div lang="nl" data-language="nl" hidden>
       <header class="blog-post-header">
         <p class="blog-week">Week 1 · Stage bij NMBS</p>
@@ -147,9 +338,10 @@
         <p>Mijn eerste week draaide om ontdekken, observeren en leren. Ik wacht nog op duidelijkheid over mijn taken en projecten voor de komende weken, maar ik kijk ernaar uit om ervaring op te doen, meer collega's te ontmoeten en wat ik tijdens mijn studies heb geleerd in de praktijk toe te passen.</p>
       </section>
     </div>
+
   </article>
 
-  <!-- Voeg hier later de volgende wekelijkse blogpost toe. -->
+  <!-- Voeg hier later nieuwe blogposts toe. -->
 
 </main>
 
@@ -174,28 +366,520 @@ document.querySelectorAll('a, button').forEach((element) => {
     cursor.classList.remove('big');
   });
 });
+</script>
+
+<script type="module">
+import {
+  initializeApp
+} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js';
+
+import {
+  getAuth,
+  signInAnonymously
+} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js';
+
+import {
+  getFirestore,
+  collection,
+  doc,
+  query,
+  orderBy,
+  limit,
+  onSnapshot,
+  addDoc,
+  runTransaction,
+  serverTimestamp
+} from 'https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js';
+
+const app = initializeApp({
+  apiKey: 'AIzaSyDKQN8OtdJv51s_0C92TPPSXaGDEBGfSTg',
+  authDomain: 'abigail-blog-b7691.firebaseapp.com',
+  projectId: 'abigail-blog-b7691',
+  storageBucket: 'abigail-blog-b7691.firebasestorage.app',
+  messagingSenderId: '705629094297',
+  appId: '1:705629094297:web:2cf8368d77c7dfab7ed308'
+});
+
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+let signInPromise;
+let language = 'en';
+const views = [];
 
 const translations = {
   en: {
     about: 'About',
     talk: "Let's Talk",
     title: 'My <em>Journey</em>',
-    intro: 'Weekly stories from my internship at NMBS.',
-    footer: '© 2026 Abigail Gyau — All rights reserved'
+    intro: 'Stories from my internship at NMBS.',
+    footer: '© 2026 Abigail Gyau — All rights reserved',
+    like: 'Like',
+    liked: 'Liked',
+    comments: 'Comments',
+    name: 'Your name',
+    message: 'Your comment',
+    send: 'Post comment',
+    posting: 'Posting…',
+    note: 'Your name and comment will be visible to other visitors.',
+    latest: 'Showing the latest 50 comments.',
+    loading: 'Connecting to likes and comments…',
+    empty: 'No comments yet. Be the first to respond.',
+    unavailable: 'Likes and comments are temporarily unavailable. Please try again.',
+    failed: 'Your change could not be confirmed. Please check your connection and try again.',
+    invalid: 'Enter a name (up to 60 characters) and a comment (up to 1500 characters).',
+    saved: 'Your comment has been posted.',
+    retry: 'Try again'
   },
   nl: {
     about: 'Over Mij',
     talk: 'Contacteer Mij',
     title: 'Mijn <em>Reis</em>',
-    intro: 'Wekelijkse verhalen over mijn stage bij NMBS.',
-    footer: '© 2026 Abigail Gyau — Alle rechten voorbehouden'
+    intro: 'Verhalen over mijn stage bij NMBS.',
+    footer: '© 2026 Abigail Gyau — Alle rechten voorbehouden',
+    like: 'Vind ik leuk',
+    liked: 'Vind ik leuk',
+    comments: 'Reacties',
+    name: 'Je naam',
+    message: 'Je reactie',
+    send: 'Reactie plaatsen',
+    posting: 'Bezig met plaatsen…',
+    note: 'Je naam en reactie zijn zichtbaar voor andere bezoekers.',
+    latest: 'De laatste 50 reacties worden getoond.',
+    loading: 'Verbinding maken met likes en reacties…',
+    empty: 'Nog geen reacties. Reageer als eerste.',
+    unavailable: 'Likes en reacties zijn tijdelijk niet beschikbaar. Probeer het opnieuw.',
+    failed: 'Je wijziging kon niet worden bevestigd. Controleer je verbinding en probeer het opnieuw.',
+    invalid: 'Vul een naam (maximaal 60 tekens) en een reactie (maximaal 1500 tekens) in.',
+    saved: 'Je reactie is geplaatst.',
+    retry: 'Opnieuw proberen'
   }
 };
 
-function setLanguage(language) {
+async function visitor() {
+  await auth.authStateReady();
+
+  if (auth.currentUser) {
+    return auth.currentUser;
+  }
+
+  if (!signInPromise) {
+    signInPromise = signInAnonymously(auth)
+      .then((result) => result.user)
+      .finally(() => {
+        signInPromise = undefined;
+      });
+  }
+
+  return signInPromise;
+}
+
+function ready(view) {
+  return Boolean(
+    view.user &&
+    view.likesReady &&
+    view.commentsReady &&
+    !view.failed
+  );
+}
+
+function render(view) {
   const copy = translations[language];
 
-  document.documentElement.lang = language;
+  view.box.querySelectorAll('[data-label]').forEach((element) => {
+    element.textContent = copy[element.dataset.label];
+  });
+
+  view.like.textContent =
+    (view.liked ? '♥ ' + copy.liked : '♡ ' + copy.like) +
+    ' · ' +
+    (view.likes === null ? '—' : view.likes);
+
+  view.like.setAttribute('aria-pressed', String(view.liked));
+  view.like.disabled = view.busy || !ready(view);
+  view.submit.disabled = view.busy || !ready(view);
+  view.submit.textContent = copy[view.posting ? 'posting' : 'send'];
+
+  view.form.querySelectorAll('input, textarea').forEach((field) => {
+    field.disabled = view.posting;
+  });
+
+  view.retry.hidden = !view.failed;
+  view.retry.disabled = view.busy;
+
+  view.box.setAttribute(
+    'aria-busy',
+    String(view.busy || (!ready(view) && !view.failed))
+  );
+
+  const status = view.failed
+    ? 'unavailable'
+    : !ready(view)
+      ? 'loading'
+      : view.statusKey;
+
+  view.status.textContent = status ? copy[status] : '';
+  view.empty.hidden = !view.commentsReady || view.comments.length > 0;
+  view.latest.hidden = view.comments.length < 50;
+
+  view.list.replaceChildren();
+
+  view.comments.forEach((comment) => {
+    const item = document.createElement('li');
+    const name = document.createElement('strong');
+    const text = document.createElement('p');
+
+    name.textContent = comment.name;
+    text.textContent = comment.text;
+
+    item.append(name);
+
+    const date = comment.createdAt?.toDate?.();
+
+    if (date instanceof Date && !Number.isNaN(date.getTime())) {
+      const time = document.createElement('time');
+
+      time.dateTime = date.toISOString();
+      time.textContent = new Intl.DateTimeFormat(
+        language === 'nl' ? 'nl-BE' : 'en-GB',
+        {
+          dateStyle: 'medium',
+          timeStyle: 'short'
+        }
+      ).format(date);
+
+      item.append(time);
+    }
+
+    item.append(text);
+    view.list.append(item);
+  });
+}
+
+async function connect(view) {
+  const generation = ++view.generation;
+
+  view.unsubscribers.forEach((unsubscribe) => unsubscribe());
+  view.unsubscribers = [];
+  view.failed = false;
+  view.likesReady = false;
+  view.commentsReady = false;
+  view.statusKey = '';
+
+  render(view);
+
+  try {
+    const user = await visitor();
+
+    if (view.generation !== generation) {
+      return;
+    }
+
+    view.user = user;
+
+    const failed = (error) => {
+      console.warn(
+        'Firebase subscription:',
+        error?.code || 'connection-error'
+      );
+
+      if (view.generation !== generation) {
+        return;
+      }
+
+      view.failed = true;
+      render(view);
+    };
+
+    const listen = (source, kind, update) => {
+      return onSnapshot(
+        source,
+        { includeMetadataChanges: true },
+        (snapshot) => {
+          if (
+            view.generation !== generation ||
+            snapshot.metadata.hasPendingWrites
+          ) {
+            return;
+          }
+
+          view[kind + 'Ready'] = !snapshot.metadata.fromCache;
+
+          if (!snapshot.metadata.fromCache) {
+            update(snapshot);
+          }
+
+          render(view);
+        },
+        failed
+      );
+    };
+
+    view.unsubscribers.push(
+      listen(
+        collection(db, 'posts', view.post, 'likes'),
+        'likes',
+        (snapshot) => {
+          view.likes = snapshot.size;
+          view.liked = snapshot.docs.some(
+            (item) => item.id === user.uid
+          );
+        }
+      )
+    );
+
+    view.unsubscribers.push(
+      listen(
+        query(
+          collection(db, 'posts', view.post, 'comments'),
+          orderBy('createdAt', 'desc'),
+          limit(50)
+        ),
+        'comments',
+        (snapshot) => {
+          view.comments = snapshot.docs
+            .map((item) => item.data())
+            .reverse();
+        }
+      )
+    );
+  } catch (error) {
+    console.warn(
+      'Firebase connection:',
+      error?.code || 'connection-error'
+    );
+
+    if (view.generation === generation) {
+      view.failed = true;
+      render(view);
+    }
+  }
+}
+
+async function change(view, data) {
+  if (!ready(view) || view.busy) {
+    return;
+  }
+
+  view.busy = true;
+  view.posting = data.action === 'comment';
+  view.statusKey = '';
+
+  render(view);
+
+  try {
+    if (auth.currentUser?.uid !== view.user.uid) {
+      throw new Error('Visitor changed');
+    }
+
+    if (data.action === 'like') {
+      const ownLike = doc(
+        db,
+        'posts',
+        view.post,
+        'likes',
+        view.user.uid
+      );
+
+      const liked = !view.liked;
+
+      await runTransaction(db, async (transaction) => {
+        const existing = await transaction.get(ownLike);
+
+        if (liked && !existing.exists()) {
+          transaction.set(ownLike, {
+            createdAt: serverTimestamp()
+          });
+        }
+
+        if (!liked && existing.exists()) {
+          transaction.delete(ownLike);
+        }
+      });
+    } else {
+      await addDoc(
+        collection(db, 'posts', view.post, 'comments'),
+        {
+          authorId: view.user.uid,
+          name: data.name,
+          text: data.text,
+          createdAt: serverTimestamp()
+        }
+      );
+
+      view.form.reset();
+      view.statusKey = 'saved';
+    }
+  } catch {
+    view.statusKey = 'failed';
+
+    if (auth.currentUser?.uid !== view.user?.uid) {
+      view.failed = true;
+    }
+  } finally {
+    view.busy = false;
+    view.posting = false;
+    render(view);
+  }
+}
+
+document.querySelectorAll('.blog-post').forEach((post) => {
+  const box = document.createElement('section');
+
+  box.className = 'blog-interactions';
+  box.setAttribute('aria-labelledby', post.id + '-comments');
+
+  box.innerHTML = `
+    <button
+      type="button"
+      class="blog-like"
+      aria-pressed="false"
+      disabled
+    ></button>
+
+    <h3
+      id="${post.id}-comments"
+      data-label="comments"
+    ></h3>
+
+    <p
+      class="blog-comment-status"
+      role="status"
+      aria-live="polite"
+    ></p>
+
+    <button
+      type="button"
+      class="blog-retry"
+      data-label="retry"
+      hidden
+    ></button>
+
+    <p
+      class="blog-comment-empty"
+      data-label="empty"
+      hidden
+    ></p>
+
+    <ol class="blog-comment-list"></ol>
+
+    <p
+      class="blog-comment-note blog-comment-latest"
+      data-label="latest"
+      hidden
+    ></p>
+
+    <form class="blog-comment-form">
+      <label
+        for="${post.id}-name"
+        data-label="name"
+      ></label>
+
+      <input
+        id="${post.id}-name"
+        name="name"
+        autocomplete="name"
+        maxlength="60"
+        required
+      >
+
+      <label
+        for="${post.id}-text"
+        data-label="message"
+      ></label>
+
+      <textarea
+        id="${post.id}-text"
+        name="text"
+        maxlength="1500"
+        required
+      ></textarea>
+
+      <p
+        class="blog-comment-note"
+        data-label="note"
+      ></p>
+
+      <button type="submit" disabled></button>
+    </form>
+  `;
+
+  post.append(box);
+
+  const view = {
+    post: post.id,
+    box,
+    user: null,
+    likes: null,
+    liked: false,
+    comments: [],
+    likesReady: false,
+    commentsReady: false,
+    busy: false,
+    posting: false,
+    failed: false,
+    statusKey: '',
+    generation: 0,
+    unsubscribers: [],
+
+    like: box.querySelector('.blog-like'),
+    submit: box.querySelector('[type="submit"]'),
+    retry: box.querySelector('.blog-retry'),
+    status: box.querySelector('.blog-comment-status'),
+    empty: box.querySelector('.blog-comment-empty'),
+    list: box.querySelector('.blog-comment-list'),
+    latest: box.querySelector('.blog-comment-latest'),
+    form: box.querySelector('form')
+  };
+
+  views.push(view);
+
+  view.like.addEventListener('click', () => {
+    change(view, { action: 'like' });
+  });
+
+  view.retry.addEventListener('click', () => {
+    connect(view);
+  });
+
+  view.form.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    if (!ready(view) || view.busy) {
+      return;
+    }
+
+    const data = new FormData(view.form);
+    const name = String(data.get('name') || '').trim();
+    const text = String(data.get('text') || '')
+      .replace(/\r\n?/g, '\n')
+      .trim();
+
+    if (
+      !name ||
+      name.length > 60 ||
+      !text ||
+      text.length > 1500 ||
+      /[\r\n\t]/.test(name)
+    ) {
+      view.statusKey = 'invalid';
+      render(view);
+      return;
+    }
+
+    change(view, {
+      action: 'comment',
+      name,
+      text
+    });
+  });
+});
+
+function setLanguage(value) {
+  language = value;
+  const copy = translations[value];
+
+  document.documentElement.lang = value;
   document.getElementById('nav-about').textContent = copy.about;
   document.getElementById('talk-btn').textContent = copy.talk;
   document.getElementById('blog-title').innerHTML = copy.title;
@@ -203,15 +887,17 @@ function setLanguage(language) {
   document.getElementById('footer-text').textContent = copy.footer;
 
   document.querySelectorAll('[data-language]').forEach((block) => {
-    block.hidden = block.dataset.language !== language;
+    block.hidden = block.dataset.language !== value;
   });
 
-  ['nl', 'en'].forEach((value) => {
-    document.getElementById(value + '-btn').setAttribute(
+  ['nl', 'en'].forEach((item) => {
+    document.getElementById(item + '-btn').setAttribute(
       'aria-pressed',
-      String(value === language)
+      String(item === value)
     );
   });
+
+  views.forEach(render);
 }
 
 document.getElementById('nl-btn').addEventListener('click', () => {
@@ -221,6 +907,9 @@ document.getElementById('nl-btn').addEventListener('click', () => {
 document.getElementById('en-btn').addEventListener('click', () => {
   setLanguage('en');
 });
+
+setLanguage('en');
+views.forEach(connect);
 </script>
 
 </body>

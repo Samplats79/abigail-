@@ -181,7 +181,82 @@
     Stories from my internship at NMBS.
   </p>
 
-  <!-- NIEUWE BLOGPOST -->
+  <!-- BLOGPOST 29/11 -->
+  <article class="blog-post" id="respect-starts-with-you-2026-11-29">
+
+    <!-- ENGLISH -->
+    <div lang="en" data-language="en">
+      <header class="blog-post-header">
+        <p class="blog-week">
+          Internship update · NMBS ·
+          <time datetime="2026-11-29">29/11</time>
+        </p>
+
+        <h2 class="blog-post-title">
+          Respect Starts With You
+        </h2>
+
+        <figure style="max-width: 600px; margin: 24px auto; aspect-ratio: 16 / 9; overflow: hidden;">
+          <img
+            src="images/two.jpeg"
+            alt="NMBS area with the B logo and presentation stands"
+            loading="lazy"
+            style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: center;"
+          >
+        </figure>
+
+        <p>This week, I had the opportunity to work on NMBS’s “Respect Starts With You” campaign. As part of this project, I interviewed several colleagues about what respect means to them, how they experience it at work and what they consider most important.</p>
+      </header>
+
+      <div class="blog-entry">
+        <p>I created the interview as a communication tool to encourage conversations between colleagues and strengthen internal communication within the team. I enjoyed hearing their different perspectives and turning an important message into something personal and meaningful.</p>
+
+        <p>This experience allowed me to put my creativity and communication skills into practice. It also reminded me that communication is not just about sharing information, but also about bringing people together.</p>
+
+        <p class="blog-mood" style="color: var(--rose-light);">
+          Mood: Creative &amp; Inspired
+        </p>
+      </div>
+    </div>
+
+    <!-- NEDERLANDS -->
+    <div lang="nl" data-language="nl" hidden>
+      <header class="blog-post-header">
+        <p class="blog-week">
+          Stage-update · NMBS ·
+          <time datetime="2026-11-29">29/11</time>
+        </p>
+
+        <h2 class="blog-post-title">
+          Respect Starts With You
+        </h2>
+
+        <figure style="max-width: 600px; margin: 24px auto; aspect-ratio: 16 / 9; overflow: hidden;">
+          <img
+            src="images/two.jpeg"
+            alt="NMBS-ruimte met het B-logo en presentatiestanden"
+            loading="lazy"
+            style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: center;"
+          >
+        </figure>
+
+        <p>Deze week kreeg ik de kans om mee te werken aan de campagne “Respect Starts With You” van NMBS. Voor dit project interviewde ik verschillende collega’s over wat respect voor hen betekent, hoe zij het op het werk ervaren en wat zij het belangrijkst vinden.</p>
+      </header>
+
+      <div class="blog-entry">
+        <p>Ik werkte het interview uit als communicatiemiddel om gesprekken tussen collega’s te stimuleren en de interne communicatie binnen het team te versterken. Ik vond het fijn om hun verschillende perspectieven te horen en een belangrijke boodschap een persoonlijke en betekenisvolle invulling te geven.</p>
+
+        <p>Deze ervaring gaf me de kans om mijn creativiteit en communicatievaardigheden in de praktijk te brengen. Ze herinnerde me er ook aan dat communicatie niet alleen draait om informatie delen, maar ook om mensen met elkaar te verbinden.</p>
+
+        <p class="blog-mood" style="color: var(--rose-light);">
+          Gevoel: Creatief &amp; geïnspireerd
+        </p>
+      </div>
+    </div>
+
+  </article>
+
+  <!-- BLOGPOST 22/10 -->
   <article class="blog-post" id="respect-starts-with-you">
 
     <!-- ENGLISH -->
@@ -340,8 +415,6 @@
     </div>
 
   </article>
-
-  <!-- Voeg hier later nieuwe blogposts toe. -->
 
 </main>
 
@@ -540,6 +613,7 @@ function render(view) {
       const time = document.createElement('time');
 
       time.dateTime = date.toISOString();
+
       time.textContent = new Intl.DateTimeFormat(
         language === 'nl' ? 'nl-BE' : 'en-GB',
         {
@@ -851,6 +925,7 @@ document.querySelectorAll('.blog-post').forEach((post) => {
 
     const data = new FormData(view.form);
     const name = String(data.get('name') || '').trim();
+
     const text = String(data.get('text') || '')
       .replace(/\r\n?/g, '\n')
       .trim();
